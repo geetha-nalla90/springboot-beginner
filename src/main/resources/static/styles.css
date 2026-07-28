@@ -40,3 +40,10 @@ body{
     width:100%;
     /* or 350px or 300px*/
 }
+
+.card button{
+    width:70%;
+    padding:8px;
+    margin-bottom:20px;
+    cursor: pointer;
+}
