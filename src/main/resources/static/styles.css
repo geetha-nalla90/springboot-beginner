@@ -6,14 +6,18 @@ h1{
     border-width:2px;
     border-color:grey;
     border-style:solid;
-    padding:20px;
+    padding:8px;
     text-align:center;
     background-color: white;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:4px 8px;
 }
 .navbar a{
-padding:25px;
-text-decoration: none;
-color:grey
+    padding:8px 12px;
+    text-decoration: none;
+    color:grey;
 }
 
 .navbar a:hover{
@@ -27,7 +31,8 @@ body{
 
 .card{
     border:2px solid grey;
-    width:350px;
+    box-sizing:border-box;
+    width:min(350px, calc(100% - 32px));
     text-align:center;
     margin-top:80px;
     margin-left:auto;
@@ -38,6 +43,8 @@ body{
 }
 .card img{
     width:100%;
+    height:auto;
+    display:block;
     /* or 350px or 300px*/
 }
 
